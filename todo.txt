@@ -1,0 +1,15 @@
+PS F:\Applications On Stage\Django Backends\django_practice> python -m venv venv
+PS F:\Applications On Stage\Django Backends\django_practice> venv\Scripts\activate
+(venv) PS F:\Applications On Stage\Django Backends\django_practice> python manage.py runserver
+
+
+
+
+
+
+1.(venv) PS F:\Applications On Stage\Django Backends\django_practice\first_project\first_project> docker build -t firstapp .
+
+2.docker run -p 8000:8000 firstapp
+
+--renaing container
+3.docker rename 347a2a35c3ceaee2206f41d6fc1faadb547ef3dc03e9f961ca0e25634ac7b1d5 "python_backend_server"
